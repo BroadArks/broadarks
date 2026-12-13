@@ -28,7 +28,7 @@ export const DIVISIONS = [
     site: "yandnow.com",
     index: "01",
     art: "/img/division-ynow.svg",
-    logo: "/img/logos/ynow.png",
+    logo: "/img/logos/ynow-registered.png",
     // Page palette sampled from the logo; applied subtly on the division page only.
     theme: { fill: "#2B3192", sky: "#22A9E0", skySoft: "#e8f6fd", tint: "#eef0fb" },
     hero: "/img/hero-ynow.svg",
@@ -97,7 +97,7 @@ export const DIVISIONS = [
     site: "karigreen.com",
     index: "03",
     art: "/img/division-karigreen.svg",
-    logo: "/img/logos/karigreen.png",
+    logo: "/img/logos/karigreen-foundation.png",
     theme: { fill: "#1F4E27", sky: "#2F7A3A", skySoft: "#edf5ec", tint: "#f7f0e4" },
     hero: "/img/hero-karigreen.svg",
   },
