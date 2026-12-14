@@ -97,7 +97,7 @@ export const DIVISIONS = [
     site: "karigreen.com",
     index: "03",
     art: "/img/division-karigreen.svg",
-    logo: "/img/logos/karigreen-foundation.png",
+    logo: "/img/logos/karigreen-initiative.png",
     theme: { fill: "#1F4E27", sky: "#2F7A3A", skySoft: "#edf5ec", tint: "#f7f0e4" },
     hero: "/img/hero-karigreen.svg",
   },
