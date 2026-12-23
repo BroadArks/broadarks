@@ -154,25 +154,25 @@ export const CONTACT = {
 
 export const FOUNDERS = [
   {
-    name: "Mr. Pankaj Dutta",
+    name: "Pankaj Dutta",
     role: "Co-Founder",
     image: "/img/founder-pankaj-dutta.jpg",
-    bio: "Mr. Pankaj Dutta has spent close to three decades building enterprises across technology, manufacturing and services, the kind of work that only looks like strategy in hindsight and feels like stubbornness at the time. At BroadArks he holds the long view: which core competencies India should own, which businesses deserve patience, and what progress should feel like for the people on the other side of it.",
+    bio: "Pankaj Dutta has spent close to three decades building enterprises across technology, manufacturing and services, the kind of work that only looks like strategy in hindsight and feels like stubbornness at the time. At BroadArks he holds the long view: which core competencies India should own, which businesses deserve patience, and what progress should feel like for the people on the other side of it.",
     focus: ["Enterprise Strategy", "Advanced Technology", "Capital & Governance"],
   },
   {
-    name: "Dr. Kaveri Dutta",
+    name: "Kaveri Dutta",
     role: "Co-Founder",
     image: "/img/cofounder-kaveri-dutta.jpg",
-    bio: "Dr. Kaveri Dutta works at the intersection of human development, learning systems and social outcomes. Her research-led approach shapes how BroadArks designs for people, from professional training pathways and artisan livelihoods to the measurement frameworks that tell us whether any of it actually worked.",
+    bio: "Kaveri Dutta works at the intersection of human development, learning systems and social outcomes. Her research-led approach shapes how BroadArks designs for people, from professional training pathways and artisan livelihoods to the measurement frameworks that tell us whether any of it actually worked.",
     focus: ["Human Development", "Learning Design", "Impact & Research"],
   },
 ];
 
 export const STATS = [
-  { value: 4, suffix: "", label: "Divisions under one ambition", note: "Abilities, technology, commerce, impact" },
-  { value: 2020, suffix: "", label: "Founded in March", note: "Built through an uncertain decade", plain: true },
-  { value: 12, suffix: "+", label: "States of operating footprint", note: "Across India and growing" },
+  { value: 4, suffix: "", label: "Divisions, one ambition", note: "Abilities, technology, commerce, impact" },
+  { value: 2014, suffix: "", label: "Year founded", note: "Built through an uncertain decade", plain: true },
+  { value: 19, suffix: "+", label: "States of operating footprint", note: "Across India and growing" },
   { value: 25000, suffix: "+", label: "Lives touched across programmes", note: "Learners, artisans, communities" },
 ];
 
@@ -200,11 +200,11 @@ export const PRINCIPLES = [
 ];
 
 export const TIMELINE = [
-  { year: "2020", title: "BroadArks is founded", text: "Mr. Pankaj Dutta and Dr. Kaveri Dutta establish BroadArks in March 2020, with a single conviction: enterprise, technology and human development belong in the same sentence." },
+  { year: "2014", title: "BroadArks is founded", text: "Pankaj Dutta and Kaveri Dutta establish BroadArks in 2014, with a single conviction: enterprise, technology and human development belong in the same sentence." },
   { year: "2021", title: "Y&Now takes shape", text: "The future-focused learning platform begins connecting academia and industry with programmes built around emerging technology and practical know-how." },
   { year: "2022", title: "Karigreen opens the craft studio", text: "Artisan clusters meet contemporary design, digital platforms and responsible production." },
   { year: "2023", title: "BroadArks Foundation is constituted", text: "The not-for-profit entity extends the philosophy into access, systems, data and outcomes." },
-  { year: "2024", title: "Vihanga.ai begins engineering", text: "Work starts across AI, robotics, autonomous systems and UAVs, including strategic and defence-relevant applications." },
+  { year: "2025", title: "Vihanga.ai begins engineering", text: "Work starts across AI, robotics, autonomous systems and UAVs, including strategic and defence-relevant applications." },
   { year: "Now", title: "One world, four expressions", text: "Four divisions, one shared ambition: meaningful progress for people, businesses and communities." },
 ];
 
