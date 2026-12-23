@@ -29,7 +29,7 @@ export function AboutIntro() {
           />
           <div className="mt-6 flex flex-wrap items-center justify-between gap-4 text-xs text-stone-soft">
             <span>BroadArks · Bhopal</span>
-            <span>Est. March 2020</span>
+            <span>Est. 2014</span>
           </div>
         </div>
       </section>
@@ -196,9 +196,9 @@ function VMWord({ word, progress, range }) {
 
 export function Story() {
   const paras = [
-    "BroadArks was founded in March 2020, a month that taught every founder in the world the difference between a plan and a conviction. Mr. Pankaj Dutta and Dr. Kaveri Dutta had both spent careers on opposite sides of the same challenge: one building enterprises and competencies, the other studying what actually changes a person's circumstances.",
+    "BroadArks was founded in 2014. Pankaj Dutta and Kaveri Dutta had both spent careers on opposite sides of the same challenge: one building enterprises and competencies, the other studying what actually changes a person's circumstances.",
     "What they kept arriving at was the same conclusion from different directions. Technology, left to itself, concentrates advantage. Human development, without technology, struggles to scale. Neither works alone at the size of the problem India is facing, and neither should be asked to.",
-    "So BroadArks was built as a parent company rather than a single business: a structure deliberately wide enough to hold a training platform, a deep-tech venture, a responsible commerce house and a not-for-profit foundation, without any one of them distorting the others.",
+    "BroadArks was built as a parent company rather than a single business: a structure deliberately wide enough to hold a training platform, a deep-tech venture, a responsible commerce house and a not-for-profit foundation, without any one of them distorting the others.",
     "Each division has its own market, its own timeline and its own definition of excellence. What they share is a test they must pass before anything ships: does this expand what a person can do?",
   ];
 
@@ -209,7 +209,7 @@ export function Story() {
           <div className="lg:sticky lg:top-32">
             <SectionLabel>The story</SectionLabel>
             <h2 className="display-2 mt-5 max-w-[11ch] font-sans">
-              <Words text="An unlikely month to begin." />
+              <Words text="How it all began." />
             </h2>
             <div className="mt-8 max-w-xs">
               <Parallax distance={20}>
@@ -306,7 +306,7 @@ export function Timeline() {
           <div className="lg:sticky lg:top-32">
             <SectionLabel light>The road so far</SectionLabel>
             <h2 className="display-2 mt-5 max-w-[10ch] font-sans text-white">
-              <Words text="Six years, four divisions." />
+              <Words text="Twelve years, four divisions." />
             </h2>
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-white/55">
               Built one conviction at a time, with each division opened only when the problem was

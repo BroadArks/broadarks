@@ -21,7 +21,7 @@ export default function DivisionsPage() {
         lead="Future skills, advanced technology, responsible commerce and social development. Each division carries its own market and its own timeline, and each is judged by what changes for the people it serves."
         meta={[
           { label: "Divisions", value: "Four" },
-          { label: "Since", value: "2020" },
+          { label: "Since", value: "2014" },
           { label: "Footprint", value: "India & beyond" },
           { label: "Structure", value: "Ventures + Foundation" },
         ]}

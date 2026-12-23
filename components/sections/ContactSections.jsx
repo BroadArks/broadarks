@@ -394,9 +394,6 @@ export function VisitUs() {
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <SectionLabel>Find us</SectionLabel>
-            <h2 className="display-3 mt-5 max-w-[14ch] font-sans">
-              <Words text="Come and see the work." />
-            </h2>
           </div>
           <ArrowLink
             href={CONTACT.mapsUrl}
