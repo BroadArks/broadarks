@@ -25,9 +25,7 @@ export function DivisionBlock({ d, i }) {
           <div className="lg:col-span-6 lg:[direction:ltr]">
             <Parallax distance={30}>
               <div className="card-glow">
-                <CurtainMedia tone="bg-white border border-line" ratio="aspect-[5/4]">
-                  <img src={d.logo} alt={d.name} className="max-h-[36%] w-[60%] object-contain" />
-                </CurtainMedia>
+                <CurtainMedia src={d.art} alt={d.artAlt} ratio="aspect-[5/4]" />
               </div>
             </Parallax>
           </div>
@@ -155,6 +153,8 @@ export function DivisionBody({ d }) {
               </Reveal>
             ))}
           </div>
+
+          <CurtainMedia src={d.art} alt={d.artAlt} ratio="aspect-[5/4]" className="mt-12" />
 
           <div className="mt-20">
             <SectionLabel>How we operate</SectionLabel>

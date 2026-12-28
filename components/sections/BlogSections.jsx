@@ -87,7 +87,7 @@ export function ArticleBody({ post }) {
     <>
       <section className="bg-white pt-10 lg:pt-14">
         <div className="container-x">
-          <ZoomMedia src={post.image} alt="" className="h-[38vh] w-full lg:h-[64vh]" />
+          <ZoomMedia src={post.image} alt={post.imageAlt} className="h-[38vh] w-full lg:h-[64vh]" />
         </div>
       </section>
 

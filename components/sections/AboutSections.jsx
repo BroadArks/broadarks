@@ -23,8 +23,8 @@ export function AboutIntro() {
       <section className="bg-white pb-8 pt-16 lg:pb-16 lg:pt-24">
         <div className="container-x">
           <ZoomMedia
-            src="/img/about-studio.svg"
-            alt="The BroadArks operating environment"
+            src="/img/about-studio.webp"
+            alt="A design team reviewing a prototype and material samples"
             className="h-[42vh] w-full lg:h-[72vh]"
           />
           <div className="mt-6 flex flex-wrap items-center justify-between gap-4 text-xs text-stone-soft">
@@ -213,7 +213,7 @@ export function Story() {
             </h2>
             <div className="mt-8 max-w-xs">
               <Parallax distance={20}>
-                <CurtainMedia src="/img/about-people.svg" alt="" ratio="aspect-[4/5]" />
+                <CurtainMedia src="/img/about-people.webp" alt="Collaborators sketching connections in a shared notebook" ratio="aspect-[4/5]" />
               </Parallax>
             </div>
           </div>
