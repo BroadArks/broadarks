@@ -28,7 +28,7 @@ const { DIVISIONS, POSTS } = await import(`data:text/javascript,${encodeURICompo
 
 /* [file, eyebrow, headline, accent line, artwork] — copy matches each page hero. */
 const CARDS = [
-  ["home", "One World · Four Divisions · Since 2020", "Building integrated systems", "for long-term human progress.", "home-scope"],
+  ["home", "One World · Four Divisions · Since 2014", "Building integrated systems", "for long-term human progress.", "home-scope"],
   ["about", "About BroadArks", "One company, four ways of asking", "the same question.", "about-people"],
   ["divisions", "One World · Four Divisions", "Different problems.", "The same measure.", "about-field"],
   ["contact", "Contact", "Start a", "conversation.", "contact-map"],

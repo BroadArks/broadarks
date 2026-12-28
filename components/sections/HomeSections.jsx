@@ -108,7 +108,6 @@ export function FoundersStrip() {
               <Parallax key={f.name} distance={i === 0 ? 26 : -26}>
                 <CurtainMedia src={f.image} alt={f.name} ratio="aspect-[4/5]" />
                 <p className="mt-4 font-sans text-sm text-ink">{f.name}</p>
-                <p className="text-xs text-stone-soft">{f.role}</p>
               </Parallax>
             ))}
           </div>
@@ -123,9 +122,8 @@ export function FoundersStrip() {
           </blockquote>
           <Reveal delay={0.2}>
             <p className="mt-8 max-w-lg text-[0.95rem] leading-relaxed text-stone">
-              Mr. Pankaj Dutta and Dr. Kaveri Dutta founded BroadArks in March 2020, an unlikely month to
-              begin anything. That timing shaped the company: patient, pragmatic, and unwilling to
-              confuse activity with progress.
+              Pankaj Dutta and Kaveri Dutta founded BroadArks in 2014. The company they built is
+              patient, pragmatic, and unwilling to confuse activity with progress.
             </p>
             <div className="mt-8 flex flex-wrap gap-8">
               <ArrowLink href="/about">Meet the founders</ArrowLink>

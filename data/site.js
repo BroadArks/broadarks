@@ -27,7 +27,8 @@ export const DIVISIONS = [
     href: "https://www.yandnow.com",
     site: "yandnow.com",
     index: "01",
-    art: "/img/division-ynow.svg",
+    art: "/img/division-ynow.webp",
+    artAlt: "A mentor guiding two learners through a laptop project",
     logo: "/img/logos/ynow-registered.png",
     // Page palette sampled from the logo; applied subtly on the division page only.
     theme: { fill: "#2B3192", sky: "#22A9E0", skySoft: "#e8f6fd", tint: "#eef0fb" },
@@ -61,7 +62,8 @@ export const DIVISIONS = [
     href: "https://www.vihanga.ai",
     site: "vihanga.ai",
     index: "02",
-    art: "/img/division-vihanga.svg",
+    art: "/img/division-vihanga.webp",
+    artAlt: "An operator testing a camera drone over open countryside",
     logo: "/img/logos/vihanga.png",
     theme: { fill: "#003366", sky: "#A97F00", skySoft: "#fdf6dc", tint: "#eaf0f8" },
     hero: "/img/hero-vihanga.svg",
@@ -96,7 +98,8 @@ export const DIVISIONS = [
     href: "https://www.karigreen.com",
     site: "karigreen.com",
     index: "03",
-    art: "/img/division-karigreen.svg",
+    art: "/img/division-karigreen.webp",
+    artAlt: "A textile designer examining an indigo weave in a studio",
     logo: "/img/logos/karigreen-initiative.png",
     theme: { fill: "#1F4E27", sky: "#2F7A3A", skySoft: "#edf5ec", tint: "#f7f0e4" },
     hero: "/img/hero-karigreen.svg",
@@ -129,7 +132,8 @@ export const DIVISIONS = [
     href: "https://www.broadarksfoundation.org",
     site: "broadarksfoundation.org",
     index: "04",
-    art: "/img/division-foundation.svg",
+    art: "/img/division-foundation.webp",
+    artAlt: "A participant using a tablet with guidance from a volunteer",
     logo: "/img/logos/foundation.png",
     theme: { fill: "#15181D", sky: "#27AAE1", skySoft: "#e9f6fd", tint: "#f1f3f6" },
     hero: "/img/hero-foundation.svg",
@@ -154,25 +158,25 @@ export const CONTACT = {
 
 export const FOUNDERS = [
   {
-    name: "Mr. Pankaj Dutta",
+    name: "Pankaj Dutta",
     role: "Co-Founder",
     image: "/img/founder-pankaj-dutta.jpg",
-    bio: "Mr. Pankaj Dutta has spent close to three decades building enterprises across technology, manufacturing and services, the kind of work that only looks like strategy in hindsight and feels like stubbornness at the time. At BroadArks he holds the long view: which core competencies India should own, which businesses deserve patience, and what progress should feel like for the people on the other side of it.",
+    bio: "Pankaj Dutta has spent close to three decades building enterprises across technology, manufacturing and services, the kind of work that only looks like strategy in hindsight and feels like stubbornness at the time. At BroadArks he holds the long view: which core competencies India should own, which businesses deserve patience, and what progress should feel like for the people on the other side of it.",
     focus: ["Enterprise Strategy", "Advanced Technology", "Capital & Governance"],
   },
   {
-    name: "Dr. Kaveri Dutta",
+    name: "Kaveri Dutta",
     role: "Co-Founder",
     image: "/img/cofounder-kaveri-dutta.jpg",
-    bio: "Dr. Kaveri Dutta works at the intersection of human development, learning systems and social outcomes. Her research-led approach shapes how BroadArks designs for people, from professional training pathways and artisan livelihoods to the measurement frameworks that tell us whether any of it actually worked.",
+    bio: "Kaveri Dutta works at the intersection of human development, learning systems and social outcomes. Her research-led approach shapes how BroadArks designs for people, from professional training pathways and artisan livelihoods to the measurement frameworks that tell us whether any of it actually worked.",
     focus: ["Human Development", "Learning Design", "Impact & Research"],
   },
 ];
 
 export const STATS = [
-  { value: 4, suffix: "", label: "Divisions under one ambition", note: "Abilities, technology, commerce, impact" },
-  { value: 2020, suffix: "", label: "Founded in March", note: "Built through an uncertain decade", plain: true },
-  { value: 12, suffix: "+", label: "States of operating footprint", note: "Across India and growing" },
+  { value: 4, suffix: "", label: "Divisions, one ambition", note: "Abilities, technology, commerce, impact" },
+  { value: 2014, suffix: "", label: "Year founded", note: "Built through an uncertain decade", plain: true },
+  { value: 19, suffix: "+", label: "States of operating footprint", note: "Across India and growing" },
   { value: 25000, suffix: "+", label: "Lives touched across programmes", note: "Learners, artisans, communities" },
 ];
 
@@ -200,11 +204,11 @@ export const PRINCIPLES = [
 ];
 
 export const TIMELINE = [
-  { year: "2020", title: "BroadArks is founded", text: "Mr. Pankaj Dutta and Dr. Kaveri Dutta establish BroadArks in March 2020, with a single conviction: enterprise, technology and human development belong in the same sentence." },
+  { year: "2014", title: "BroadArks is founded", text: "Pankaj Dutta and Kaveri Dutta establish BroadArks in 2014, with a single conviction: enterprise, technology and human development belong in the same sentence." },
   { year: "2021", title: "Y&Now takes shape", text: "The future-focused learning platform begins connecting academia and industry with programmes built around emerging technology and practical know-how." },
   { year: "2022", title: "Karigreen opens the craft studio", text: "Artisan clusters meet contemporary design, digital platforms and responsible production." },
   { year: "2023", title: "BroadArks Foundation is constituted", text: "The not-for-profit entity extends the philosophy into access, systems, data and outcomes." },
-  { year: "2024", title: "Vihanga.ai begins engineering", text: "Work starts across AI, robotics, autonomous systems and UAVs, including strategic and defence-relevant applications." },
+  { year: "2025", title: "Vihanga.ai begins engineering", text: "Work starts across AI, robotics, autonomous systems and UAVs, including strategic and defence-relevant applications." },
   { year: "Now", title: "One world, four expressions", text: "Four divisions, one shared ambition: meaningful progress for people, businesses and communities." },
 ];
 
@@ -218,7 +222,8 @@ export const POSTS = [
     date: "12 August 2026",
     readTime: "6 min read",
     author: "Y&Now Editorial",
-    image: "/img/blog-01.svg",
+    image: "/img/blog-01.webp",
+    imageAlt: "A young professional demonstrating a robotics project to industry mentors",
     body: [
       { type: "p", text: "Every conversation about employability eventually arrives at the same word: gap. It is a comfortable word. It suggests distance, and distance suggests that with enough effort (a few more courses, a few more certifications) the two sides will meet somewhere in the middle." },
       { type: "p", text: "The problem is that a gap implies two things standing still. Neither is. A curriculum is a promise made years in advance, reviewed on a cycle measured in academic sessions. An industry requirement is a promise made this quarter, revised the moment a new tool ships. One of these systems is designed for stability. The other is designed for velocity. What we call a gap is really the interference pattern between two very different clocks." },
@@ -240,7 +245,8 @@ export const POSTS = [
     date: "24 June 2026",
     readTime: "8 min read",
     author: "Vihanga.ai Engineering",
-    image: "/img/blog-02.svg",
+    image: "/img/blog-02.webp",
+    imageAlt: "An engineer inspecting a circuit board in an electronics lab",
     body: [
       { type: "p", text: "There is a particular moment in every hardware programme where the spreadsheet stops helping. You have sourced the components, validated the stack, and the thing in front of you does not behave the way the model said it would. In that moment you discover whether your organisation has capability or merely procurement." },
       { type: "p", text: "The distinction matters more than it sounds. A country can consume the most advanced technology in the world and still hold none of it. Consumption is a transaction; capability is an accumulation. It lives in the engineers who have failed at something enough times to have intuition about it, in the test rigs nobody else would have built, in the supplier who now understands your tolerance requirements because you spent two years explaining them." },
@@ -261,7 +267,8 @@ export const POSTS = [
     date: "09 April 2026",
     readTime: "5 min read",
     author: "Karigreen Studio",
-    image: "/img/blog-03.svg",
+    image: "/img/blog-03.webp",
+    imageAlt: "A carved printing block beside fabric samples and a digital textile pattern",
     body: [
       { type: "p", text: "Walk into an artisan cluster with a technology brief and you will notice something uncomfortable within the first hour: the technology has very little to teach the craft. The knowledge in those hands has been refined across generations, tested against materials and seasons and failure in ways no product team has ever been stress-tested." },
       { type: "p", text: "What is genuinely missing is almost never skill. It is proximity: to design conversations happening elsewhere, to demand signals arriving too late, to markets that never learned this work existed. The gap is distributional, not technical." },

@@ -25,7 +25,7 @@ export default function HeroHome() {
   });
   const width = useTransform(mediaP, [0, 1], ["82%", "100%"]);
   const radius = useTransform(mediaP, [0, 1], [24, 0]);
-  const imgScale = useTransform(mediaP, [0, 1], [1.3, 1]);
+  const imgScale = useTransform(mediaP, [0, 1], [1.12, 1]);
 
   return (
     <section ref={ref} className="relative bg-white">
@@ -133,14 +133,14 @@ export default function HeroHome() {
       <div ref={mediaRef} className="flex justify-center bg-white py-16 lg:py-24">
         <motion.div style={{ width, borderRadius: radius }} className="relative overflow-hidden bg-ink">
           <motion.img
-            src="/img/home-scope.svg"
-            alt="Abstract representation of the BroadArks operating scope"
+            src="/img/home-scope.webp"
+            alt="Two colleagues discussing a project on a tablet"
             style={{ scale: imgScale }}
-            className="h-[46vh] w-full object-cover lg:h-[78vh]"
+            className="h-[max(24rem,46vh)] w-full object-cover object-[78%_35%] lg:h-[78vh]"
           />
-          <div className="absolute inset-0 flex items-end p-6 lg:p-14">
+          <div className="absolute inset-0 flex items-end bg-linear-to-t from-black/85 via-black/25 to-transparent p-6 lg:p-14">
             <div className="max-w-md">
-              <p className="eyebrow text-white/60">{purpose.eyebrow}</p>
+              <p className="eyebrow text-white/90">{purpose.eyebrow}</p>
               <p className="mt-3 font-sans text-xl leading-snug text-white lg:text-3xl">
                 {purpose.statement}
               </p>

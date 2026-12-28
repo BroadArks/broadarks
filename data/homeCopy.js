@@ -15,7 +15,7 @@
 
 const DIRECTION_1 = {
   hero: {
-    eyebrow: "One World · Four Divisions · Since 2020",
+    eyebrow: "One World · Four Divisions · Since 2014",
     headline: [
       [{ text: "Building integrated" }],
       [{ text: "systems", tone: "sky" }],
@@ -36,7 +36,7 @@ const DIRECTION_1 = {
 
   belief: {
     label: "Our model",
-    note: "Established in March 2020 by Mr. Pankaj Dutta and Dr. Kaveri Dutta.",
+    note: "Established in 2014 by Pankaj Dutta and Kaveri Dutta.",
     body:
       "Sustainable social and economic progress cannot happen in silos. BroadArks operates at the intersection of business strategy, digital tools, and workforce development to build scalable, repeatable models for growth across India.",
     pillars: [
@@ -147,7 +147,7 @@ const DIRECTION_1 = {
 
 const DIRECTION_2 = {
   hero: {
-    eyebrow: "One World · Four Divisions · Since 2020",
+    eyebrow: "One World · Four Divisions · Since 2014",
     headline: [
       [{ text: "Aligning" }, { text: "technology,", tone: "sky" }],
       [{ text: "enterprise, and" }],
@@ -156,7 +156,7 @@ const DIRECTION_2 = {
     ],
     lead:
       "BroadArks serves as the foundation for multi-sector initiatives that expand human possibility and build sustainable futures across India.",
-    primary: { href: "/divisions", label: "View our divisions" },
+    primary: { href: "/divisions", label: "Our divisions" },
     secondary: { href: "/about#vision", label: "Our vision" },
     railLabel: "The divisions",
   },
@@ -168,7 +168,7 @@ const DIRECTION_2 = {
 
   belief: {
     label: "Our foundation",
-    note: "Established in March 2020 by Mr. Pankaj Dutta and Dr. Kaveri Dutta.",
+    note: "Established in 2014 by Pankaj Dutta and Kaveri Dutta.",
     body:
       "Real impact occurs when technical innovation creates clear pathways for people to thrive. We combine business operations, technology systems, and community skilling into a single framework designed for nationwide execution.",
     pillars: [
@@ -273,7 +273,7 @@ const DIRECTION_2 = {
     text:
       "We partner with companies, institutions, and community leaders to build practical training models and digital systems that work on the ground.",
     primary: { href: "/contact", label: "Start a conversation" },
-    secondary: { href: "/divisions", label: "View our divisions" },
+    secondary: { href: "/divisions", label: "Our divisions" },
   },
 };
 
